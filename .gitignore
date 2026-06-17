@@ -49,3 +49,7 @@ app.*.map.json
 /ios
 config.json
 .vscode
+
+lib/core/network/full_response.dart
+lib/core/network/rest_manager_impl.dart
+lib/core/network/result.dart
